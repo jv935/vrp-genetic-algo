@@ -1,0 +1,8 @@
+pandas
+numpy
+numba
+matplotlib
+seaborn
+jupyter
+nbdime
+openpyxl

@@ -1,0 +1,17 @@
+# .gitignore
+
+.venv/
+venv/
+
+__pycache__/
+
+.ipynb_checkpoints/
+
+data/
+*.csv
+*.json
+*.sqlite
+*.xlsx
+
+*.zip
+*.pdf
